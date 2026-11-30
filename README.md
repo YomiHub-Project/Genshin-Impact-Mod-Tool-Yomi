@@ -79,10 +79,29 @@ Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật
 Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
-- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
+- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project** (extension, manifest, launcher).
+- Tác giả các dự án GitHub liên quan tới game này / Authors of the related GitHub projects:
+  - [SilentNightSound/GI-Model-Importer](https://github.com/SilentNightSound/GI-Model-Importer) — tác giả **SilentNightSound**, giấy phép GPL-3.0 (đã tích hợp)
+  - [SpectrumQT/GIMI-TEST](https://github.com/SpectrumQT/GIMI-TEST) — tác giả **SpectrumQT**, giấy phép GPL-3.0 (đã tích hợp)
+  - [SpectrumQT/GI-FPS-Unlocker-Package](https://github.com/SpectrumQT/GI-FPS-Unlocker-Package) — tác giả **SpectrumQT**, giấy phép MIT (đã tích hợp)
+  - [traveling-lumine/genshin_mod_manager](https://github.com/traveling-lumine/genshin_mod_manager) — tác giả **traveling-lumine**, giấy phép Apache-2.0 (đã tích hợp: bật/tắt, preview)
+  - [leotorrez/GI-Model-Importer-Assets](https://github.com/leotorrez/GI-Model-Importer-Assets) — tác giả **leotorrez**, giấy phép GPL-3.0 (tham khảo)
+  - [leotorrez/GI-Model-Importer](https://github.com/leotorrez/GI-Model-Importer) — tác giả **leotorrez**, giấy phép GPL-3.0 (đã tích hợp)
+  - [34736384/genshin-fps-unlock](https://github.com/34736384/genshin-fps-unlock) — tác giả **34736384**, giấy phép MIT (tham khảo: bản gốc của FPS Unlocker native)
+  - [xiaonian233/genshin-fps-unlock](https://github.com/xiaonian233/genshin-fps-unlock) — tác giả **xiaonian233**, giấy phép MIT (đã tích hợp: FPS Unlocker native đi kèm (tools\FpsUnlock\unlockfps.exe))
+  - [festivities/Blender-GenshinPBR](https://github.com/festivities/Blender-GenshinPBR) — tác giả **festivities**, giấy phép Không có LICENSE (tham khảo: shader Blender cho người làm mod (liên kết trong Tài liệu MMT))
+  - [tokafew420/genshin-impact-tools](https://github.com/tokafew420/genshin-impact-tools) — tác giả **tokafew420**, giấy phép MIT (đã tích hợp: dữ liệu Công cụ Genshin (thành tựu, nguyên liệu, bí cảnh))
+  - [Genshin-Stella-Mod/Genshin-Impact-ReShade](https://github.com/Genshin-Stella-Mod/Genshin-Impact-ReShade) — tác giả **Genshin-Stella-Mod**, giấy phép EULA (Sefinek) (tham khảo: tham khảo ReShade; EULA không cho phân phối lại)
+  - [YJX-01/genshin-artifact-up-model](https://github.com/YJX-01/genshin-artifact-up-model) — tác giả **YJX-01**, giấy phép Không có LICENSE (đã tích hợp: ý tưởng tính xác suất nâng thánh di vật (viết lại C++))
+  - [James081105/genshin-impact-mod](https://github.com/James081105/genshin-impact-mod) — tác giả **James081105**, giấy phép Không có LICENSE (tham khảo: kho tài nguyên mod mẫu (không có LICENSE, không đóng gói))
+  - [MakiseKurisu/Genshin.Models](https://github.com/MakiseKurisu/Genshin.Models) — tác giả **MakiseKurisu**, giấy phép MIT (tham khảo: tham khảo cấu trúc model)
+  - [CODER-T101/genshin-mod-manager](https://github.com/CODER-T101/genshin-mod-manager) — tác giả **CODER-T101**, giấy phép MIT (tham khảo: tham khảo quản lý mod)
+  - [ACIIL/mihoyo-face-normal-mask](https://github.com/ACIIL/mihoyo-face-normal-mask) — tác giả **ACIIL**, giấy phép Không có LICENSE (tham khảo: công cụ Blender cho người làm mod)
+  - [SilentNightSound/GIMI-Package](https://github.com/SilentNightSound/GIMI-Package) — tác giả **SilentNightSound**, giấy phép GPL-3.0 (đã tích hợp)
+- Danh sách đầy đủ (gồm trình quản lý mod, công cụ chung, phần mềm đi kèm, dự án không tích hợp và lý do): **[CREDITS.md](CREDITS.md)**.
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: SilentNightSound/GI-Model-Importer, SilentNightSound/GIMI-Package, SpectrumQT/GIMI-TEST, SpectrumQT/GI-FPS-Unlocker-Package, leotorrez/GI-Model-Importer(-Assets), traveling-lumine/genshin_mod_manager, SpectrumQT/XXMI-Launcher; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Mô hình extension: aniyomiorg/aniyomi, kodjodevf/mangayomi, Seguaz/Nekoyomi. Quản lý mod: SpectrumQT/XXMI-Launcher, SilvVF/HoyoModManagerGo, jpbhatt21 & uyujkk/Integrated Mod Manager, Nexus-Mods/NexusMods.App.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
