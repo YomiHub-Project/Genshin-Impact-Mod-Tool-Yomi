@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "standard": "Yomi-Game Mod Launcher Menu Mods (sheet \"Menu Mods\", 51 items, same layout in every extension)",
+  "groups": [
+    {
+      "id": "launch",
+      "vi": "Khởi chạy",
+      "en": "Launch",
+      "items": [
+        "Khởi chạy + Mod",
+        "Chạy không mod",
+        "Cài/Cập nhật Model Importer",
+        "Kiểm tra toàn vẹn",
+        "Nạp lại mod (F10)",
+        "Chọn file game",
+        "Tự dò game"
+      ]
+    },
+    {
+      "id": "folders",
+      "vi": "Thư mục & tiện ích",
+      "en": "Folders & utilities",
+      "items": [
+        "Mở thư mục Mods",
+        "Mở thư mục Importer",
+        "Tìm mod",
+        "Ứng dụng chạy kèm",
+        "Tạo shortcut",
+        "Đổi icon",
+        "Icon mặc định"
+      ]
+    },
+    {
+      "id": "tools",
+      "vi": "Công cụ",
+      "en": "Tools",
+      "items": [
+        "Scrip Hook V",
+        "ReShade",
+        "Công cụ (game tương ứng)",
+        "Mẫu khởi chạy",
+        "Cập nhật bảng nhân vật",
+        "Công cụ tạo mod (MIMITools)",
+        "Mở FrameAnalysis",
+        "Tài liệu MMT/MIMITools"
+      ]
+    },
+    {
+      "id": "types",
+      "vi": "Loại mod",
+      "en": "Mod types",
+      "items": [
+        "3Dmigoto Mods",
+        ".pak Mods",
+        "Mod Asset",
+        "Skin Menu",
+        "Tham số khởi chạy"
+      ]
+    },
+    {
+      "id": "library",
+      "vi": "Thư viện mod",
+      "en": "Mod library",
+      "items": [
+        "Tìm mod theo tên, nhóm, phím,...",
+        "Nhập mod",
+        "Áp dụng lại tất cả",
+        "Nhập thư mục",
+        "Làm mới cục bộ",
+        "Playlist",
+        "Làm mới",
+        "Bật/Tắt tất cả (thay bằng nút gạt)",
+        "Bật đã chọn",
+        "Tắt đã chọn",
+        "Xoá đã chọn"
+      ]
+    },
+    {
+      "id": "fix",
+      "vi": "Sửa & cập nhật",
+      "en": "Fix & update",
+      "items": [
+        "Mod Menu (Skin)",
+        "Sửa skin sau cập nhật game",
+        "Công cụ sửa mod",
+        "Dọn & kiểm tra mod",
+        "Kiểm tra cập nhật mod",
+        "Cập nhật tất cả",
+        "Khôi phục game gốc",
+        "Xoá mod",
+        "Danh sách skin cho Simple Trainer"
+      ]
+    },
+    {
+      "id": "preset",
+      "vi": "Preset",
+      "en": "Preset",
+      "items": [
+        "Preset",
+        "Lưu preset",
+        "Áp dụng",
+        "Xoá"
+      ]
+    }
+  ]
+}

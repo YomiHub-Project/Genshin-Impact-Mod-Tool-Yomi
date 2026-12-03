@@ -1,9 +1,9 @@
-# Tác giả & Ghi nhận / Credits — genshin-impact-mod-tool-yomi
+# Tác giả & Ghi nhận / Credits
 
 Danh sách tác giả, giấy phép và mức sử dụng của các dự án GitHub và phần mềm liên quan tới **Yomi-Game Mod Launcher**.
 Authors, licences and how each GitHub project / software is used by **Yomi-Game Mod Launcher**.
 
-- Nguồn: Google Sheet "Project GitHub" (mục XXV, Rar/Zip Unpack Project, Aniyomi/Mangayomi/Nekoyomi). Giấy phép đọc từ tệp LICENSE của từng repo ngày 2026-11-30.
+- Nguồn: Google Sheet "Project GitHub" (mục XXV, Rar/Zip Unpack Project, Aniyomi/Mangayomi/Nekoyomi). Giấy phép đọc từ tệp LICENSE của từng repo ngày 2026-12-03.
 - **Đã tích hợp** = tính năng được viết lại/dùng trong app; **Tham khảo** = chỉ học ý tưởng/định dạng, không chép mã; **Không tích hợp** = loại vì an toàn (cheat, bot, tiêm DLL, can thiệp anti-cheat, bẻ khoá) hoặc không liên quan; **Đi kèm** = phát hành cùng app.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với các nhà phát hành game.
 
@@ -17,8 +17,8 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 
 | Dự án / Project | Tác giả / Author | Giấy phép / License | Trạng thái / Status | Ghi chú / Notes |
 |---|---|---|---|---|
-| [kodjodevf/mangayomi](https://github.com/kodjodevf/mangayomi) | kodjodevf | Apache-2.0 | Đã tích hợp / Integrated | mô hình kho extension, Cài đặt ứng dụng, Giới thiệu / extension repo model, app settings, About |
-| [kodjodevf/M-Extension-Server](https://github.com/kodjodevf/M-Extension-Server) | kodjodevf | MPL-2.0 | Tham khảo / Reference | mô hình máy chủ/kho extension / extension server model |
+| [kodjodevf/mangayomi](https://github.com/kodjodevf/mangayomi) | kodjodevf | Apache-2.0 | Đã tích hợp / Integrated | mô hình kho extension, Cài đặt ứng dụng, Giới thiệu (03/12/2026: git không truy cập được, trang web vẫn hiện — chưa xác minh) / extension repo model, app settings, About (2026-12-03: git unreachable, web page still shown — unverified) |
+| [kodjodevf/M-Extension-Server](https://github.com/kodjodevf/M-Extension-Server) | kodjodevf | MPL-2.0 | Tham khảo / Reference | mô hình máy chủ/kho extension (03/12/2026: git không truy cập được, trang web vẫn hiện — chưa xác minh) / extension server model (2026-12-03: git unreachable, web page still shown — unverified) |
 | [Schnitzel5/ApkBridge](https://github.com/Schnitzel5/ApkBridge) | Schnitzel5 | Apache-2.0 | Tham khảo / Reference | tham khảo cầu nối extension (Android) / extension bridge reference (Android) |
 | [Schnitzel5/mangayomi-custom-buttons](https://github.com/Schnitzel5/mangayomi-custom-buttons) | Schnitzel5 | MIT | Tham khảo / Reference | tham khảo nút tuỳ biến / custom buttons reference |
 | [Schnitzel5/mangayomi-server](https://github.com/Schnitzel5/mangayomi-server) | Schnitzel5 | MIT | Tham khảo / Reference | tham khảo máy chủ đồng bộ / sync server reference |
@@ -94,6 +94,7 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | Dự án / Project | Tác giả / Author | Giấy phép / License | Trạng thái / Status | Ghi chú / Notes |
 |---|---|---|---|---|
 | [SilvVF/HoyoModManagerGo](https://github.com/SilvVF/HoyoModManagerGo) | SilvVF | MIT | Đã tích hợp / Integrated |  |
+| [SilvVF/mod_dini](https://github.com/SilvVF/mod_dini) | SilvVF | Unlicense | Tham khảo / Reference | thư viện INI của HoyoModManagerGo / INI library of HoyoModManagerGo |
 
 ## 3Dmigoto
 
@@ -149,6 +150,14 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 |---|---|---|---|---|
 | [YomiHub-Project/Yomi-Game-Mod-Fix](https://github.com/YomiHub-Project/Yomi-Game-Mod-Fix) | YomiHub-Project | GPL-3.0 | Đã tích hợp / Integrated | công cụ sửa mod (gbtools.cpp) — repo của dự án / mod fix tools (gbtools.cpp) — project repo |
 | [leotorrez/LeoTools](https://github.com/leotorrez/LeoTools) | leotorrez | MPL-2.0 | Đã tích hợp / Integrated | ORFix.ini đi kèm (tools\ORFix) / bundled ORFix.ini (tools\ORFix) |
+| [EndlesslyFlowering/ReShade_HDR_shaders](https://github.com/EndlesslyFlowering/ReShade_HDR_shaders) | EndlesslyFlowering | GPL-3.0 | Tham khảo / Reference | shader ReShade HDR (không đóng gói) / ReShade HDR shaders (not bundled) |
+| [QianMo/Unity-Shader-From-Scratch](https://github.com/QianMo/Unity-Shader-From-Scratch) | QianMo | Không có LICENSE | Tham khảo / Reference | tài liệu shader/render tham khảo / shader/rendering reference |
+| [Xiexe/Xiexes-Unity-Shaders](https://github.com/Xiexe/Xiexes-Unity-Shaders) | Xiexe | MIT | Tham khảo / Reference | tài liệu shader/render tham khảo / shader/rendering reference |
+| [crosire/reshade-shaders](https://github.com/crosire/reshade-shaders) | crosire | Không có LICENSE | Tham khảo / Reference | shader ReShade người dùng tự cài qua ReShade (không đóng gói) / ReShade shaders the user installs via ReShade (not bundled) |
+| [loyal37/loyaltools](https://github.com/loyal37/loyaltools) | loyal37 | GPL-3.0 | Tham khảo / Reference | tài liệu shader/render tham khảo / shader/rendering reference |
+| [prod80/prod80-ReShade-Repository](https://github.com/prod80/prod80-ReShade-Repository) | prod80 | MIT | Tham khảo / Reference | shader ReShade (không đóng gói) / ReShade shaders (not bundled) |
+| [taecg/ShaderReference](https://github.com/taecg/ShaderReference) | taecg | MIT | Tham khảo / Reference | tài liệu shader/render tham khảo / shader/rendering reference |
+| [zauonlok/renderer](https://github.com/zauonlok/renderer) | zauonlok | MIT | Tham khảo / Reference | tài liệu shader/render tham khảo / shader/rendering reference |
 
 ## Universal Gaming Hub
 
@@ -174,6 +183,7 @@ Authors, licences and how each GitHub project / software is used by **Yomi-Game 
 | [XXMI Libs (3dmloader.dll, d3d11.dll)](https://github.com/SpectrumQT/XXMI-Libs-Package) | SpectrumQT (dựa trên 3Dmigoto của bo3b) | GPL-3.0 | Đi kèm / Bundled | tải lúc chạy từ Releases gốc / downloaded at runtime from upstream Releases |
 | [Gói importer GIMI/HIMI/SRMI/WWMI/ZZMI/EFMI](https://github.com/YomiHub-Project/Yomi-Game-Mod-Model-Importer) | SilentNightSound, leotorrez, SpectrumQT | GPL-3.0 (HIMI/SRMI: không có LICENSE) | Đi kèm / Bundled | tải lúc chạy từ Releases gốc (danh mục Yomi-Game-Mod-Model-Importer) / downloaded at runtime from upstream Releases (Yomi-Game-Mod-Model-Importer catalog) |
 | [Dữ liệu Genshin](https://github.com/tokafew420/genshin-impact-tools) | tokafew420 | MIT | Đi kèm / Bundled | dữ liệu Công cụ Genshin trên Yomi-Website / Genshin tools data hosted on Yomi-Website |
+| [Microsoft Edge WebView2 SDK (WebView2Loader.dll)](https://www.nuget.org/packages/Microsoft.Web.WebView2) | Microsoft | BSD-3-Clause | Đi kèm / Bundled | WebView2Loader.dll cạnh exe, nạp động (Win10+); Win7/8 mở trình duyệt ngoài / WebView2Loader.dll next to the exe, loaded dynamically (Win10+); Win7/8 open the system browser |
 
 ---
 *Sinh tự động bởi `tools_src/gen_credits.py` từ `docs/credits.json` (Yomi-Game-Mode).*
